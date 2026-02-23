@@ -1,0 +1,34 @@
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.eclipse
+.project
+.classpath
+.settings/
+
+# Spring Boot
+*.log
+spring.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Environment / secrets
+.env
+application-local.properties
